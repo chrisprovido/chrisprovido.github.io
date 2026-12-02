@@ -17,9 +17,9 @@
         <p>Addressing the concerns of Biomedical Master’s &amp; Doctoral students to enhance academic opportunities and reduce conflict.</p>
     </div>
 </div>
-
+<!-- Original SRC link was also fine, just didn't have the titlecase below logo -->
 <div class="outreach-entry">
-    <img class="outreach-logo" src="https://stanfordfounders.stanford.edu/assets/logo/sfc-mark-ink.png" alt="Stanford Founders logo">
+    <img class="outreach-logo" src="chrisprovido/chrisprovido.github.io/static/assets/img/sfclogo.svg" alt="Stanford Founders logo">
     <div class="outreach-details">
         <h3>Stanford Founders</h3>
         <h4>VP of Healthcare</h4>
@@ -81,7 +81,7 @@
 </div>
 
 <div class="outreach-entry">
-    <img class="outreach-logo" src="https://media.licdn.com/dms/image/v2/C4E0BAQFiJfqrL02gYQ/company-logo_400_400/company-logo_400_400/0/1670267459566/usaeop_logo?e=1795651200&v=beta&t=5JBnmpyvdAmrXZYg34sYGoXQxz9uzUpNVZtP1CIgCik" alt="Army Educational Outreach Program and Walter Reed Research Institute logo">
+    <img class="outreach-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBRoz_gEzLgHN4yFUQ9qlEMXrxIidNJ7Si8Pf4pZkqKQTXABWr7pFj4WZi&s=10" alt="Army Educational Outreach Program and Walter Reed Research Institute logo">
     <div class="outreach-details">
         <h3>United States Army Educational Outreach Program</h3>
         <h4>Walter Reed Research Institute Near Peer Mentor</h4>
@@ -101,7 +101,7 @@
 </div>
 
 <div class="outreach-entry">
-    <img class="outreach-logo" src="https://media.licdn.com/dms/image/v2/C4E0BAQFyi67O6Oma4g/company-logo_100_100/company-logo_100_100/0/1638911355550/national_institutes_of_health_logo?e=1795651200&v=beta&t=6gPHle6JgYwwHTjob-t9F7E7QhBSMlZdRI9saMfcveg" alt="National Institutes of Health logo">
+    <img class="outreach-logo" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NIH_2013_logo_vertical.svg/3840px-NIH_2013_logo_vertical.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="National Institutes of Health logo">
     <div class="outreach-details">
         <h3>National Institutes of Health</h3>
         <h4>HiSTEP Summer Fellow</h4>
