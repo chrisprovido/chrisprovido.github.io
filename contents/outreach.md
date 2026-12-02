@@ -9,7 +9,7 @@
 </div>
 
 <div class="outreach-entry">
-    <img class="outreach-logo" src="https://media.licdn.com/dms/image/v2/D560BAQEAFJEn6GLarA/company-logo_400_400/B56Zn0ml26JQAc-/0/1760745381657?e=1795651200&v=beta&t=D8g-aiwpWgpVTas3aI2OpGlCkiIHSsRn3FRXo8qsYCo" alt="Stanford Biosciences Student Organization logo">
+    <img class="outreach-logo" src="https://med.stanford.edu/sbsa/about/current-officers/Officers_2020-2021/_jcr_content/main/panel_builder/panel_0/text_image.img.476.high.png/SBSA%20logo.png" alt="Stanford Biosciences Student Organization logo">
     <div class="outreach-details">
         <h3>Stanford Biosciences Student Organization</h3>
         <h4>President</h4>
@@ -19,7 +19,7 @@
 </div>
 
 <div class="outreach-entry">
-    <img class="outreach-logo" src="https://media.licdn.com/dms/image/v2/D560BAQEDtWILE-UGFQ/company-logo_400_400/B56Z3794QJG0AU-/0/1778048796091/stanford_founders_logo?e=1795651200&v=beta&t=0Lh9bjA93B7s2Lr_Ax1LvqkV3hKGW19lcu0f5pR2HBE" alt="Stanford Founders logo">
+    <img class="outreach-logo" src="https://stanfordfounders.stanford.edu/assets/logo/sfc-mark-ink.png" alt="Stanford Founders logo">
     <div class="outreach-details">
         <h3>Stanford Founders</h3>
         <h4>VP of Healthcare</h4>
@@ -40,7 +40,7 @@
 </div>
 
 <div class="outreach-entry">
-    <img class="outreach-logo" src="https://media.licdn.com/dms/image/v2/C560BAQH74V3iDB5G5Q/company-logo_400_400/company-logo_400_400/0/1630632331199/stanford_university_school_of_medicine_logo?e=1795651200&v=beta&t=B5OR5DhLlZ96hwBeCovcCUeKInv8WlJhRqGzpScqDpg" alt="Stanford Medicine logo">
+    <img class="outreach-logo" src="https://www.pngfind.com/pngs/m/359-3594472_stanford-medicine-logo-stanford-medicine-png-transparent-png.png" alt="Stanford Medicine logo">
     <div class="outreach-details">
         <h3>Stanford Medicine</h3>
         <h4>Various Roles</h4>
@@ -51,7 +51,7 @@
 </div>
 
 <div class="outreach-entry">
-    <img class="outreach-logo" src="https://media.licdn.com/dms/image/v2/D4E0BAQEkLlk9MvZmDA/company-logo_400_400/B4EZjxT_GAGYAY-/0/1756395205308/all_hands_and_hearts_logo?e=1795651200&v=beta&t=robQienA8vfDKcUlMwoclDUyLUnDgAaVbGV_PvEI7fA" alt="All Hands and Heart logo">
+    <img class="outreach-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTz92F7wgr7v-DQfOsindFntVqEDtC-p0qBHyrVhpQEybiJbNIxEYsykxbL&s=10" alt="All Hands and Heart logo">
     <div class="outreach-details">
         <h3>All Hands and Heart</h3>
         <h4>Hurricane Milton Disaster Relief Volunteer</h4>
